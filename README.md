@@ -11,3 +11,5 @@ Página web personal creada en 1º DAW para practucar Gi y GitHub.
 ## Autor
 
 **Francisco David Gómez Fernández** - IES Oretania (Linares)
+
+Curso 2026/2027
