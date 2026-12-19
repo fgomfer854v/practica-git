@@ -8,6 +8,8 @@ Página web personal creada en 1º DAW para practucar Gi y GitHub.
 
 - estilos.css: hoja de estilos.
 
+- `galeria.html`
+
 ## Autor
 
 **Francisco David Gómez Fernández** - IES Oretania (Linares)
